@@ -41721,3 +41721,41 @@ timestamp,city,state,lat,lon,aqi,pm25,pm10,co,no2,so2,o3,temperature,humidity,wi
 2026-12-30 22:25:23,Leh,Ladakh,34.1526,77.5771,15,15,9,,7.1,1.5,,-17.69,69,1,Clouds,overcast clouds
 2026-12-30 22:25:23,Kavaratti,Lakshadweep,10.5669,72.642,117,117,56,,5.9,0.8,10.8,28.2,77,5.52,Clouds,scattered clouds
 2026-12-30 22:25:23,Puducherry,Puducherry,11.9416,79.8083,32,32,23,,9.5,2.8,9.3,24.07,87,4.4,Clouds,broken clouds
+2026-12-31 04:13:09,Delhi,Delhi,28.6139,77.209,195,195,115,10.7,13.4,22,7.7,8.88,85,3.6,Mist,mist
+2026-12-31 04:13:09,Mumbai,Maharashtra,19.076,72.8777,165,165,121,,0.6,16,12.1,26,65,1.54,Haze,haze
+2026-12-31 04:13:09,Bangalore,Karnataka,12.9716,77.5946,76,,76,,14.4,5,,19.08,90,4.63,Clouds,few clouds
+2026-12-31 04:13:09,Kolkata,West Bengal,22.5726,88.3639,170,170,118,,13.5,7.5,7.1,18.96,82,0,Mist,mist
+2026-12-31 04:13:09,Chennai,Tamil Nadu,13.0827,80.2707,54,50,54,,4.8,2.5,12,25.9,88,1.03,Clouds,scattered clouds
+2026-12-31 04:13:09,Hyderabad,Telangana,17.385,78.4867,105,105,56,,5.6,4.2,10.4,20.73,88,2.06,Mist,mist
+2026-12-31 04:13:09,Pune,Maharashtra,18.5204,73.8567,178,178,130,,13.6,0.1,3.3,20.61,61,1.25,Clear,clear sky
+2026-12-31 04:13:09,Lucknow,Uttar Pradesh,26.8467,80.9462,153,153,118,,16.7,8.2,17.2,9.05,100,2.57,Mist,mist
+2026-12-31 04:13:09,Patna,Bihar,25.5941,85.1376,44,93,,,6.4,16.6,44.3,14.98,94,4.12,Mist,mist
+2026-12-31 04:13:09,Ahmedabad,Gujarat,23.0225,72.5714,158,158,129,,44.5,51.1,4.4,16.02,33,6.17,Smoke,smoke
+2026-12-31 04:13:09,Jaipur,Rajasthan,26.9124,75.7873,136,136,111,,18.1,11,11.2,11.68,37,2.06,Haze,haze
+2026-12-31 04:13:09,Chandigarh,Chandigarh,30.7333,76.7794,163,163,74,,16.5,1.6,5.4,10.11,42,2.9,Clouds,overcast clouds
+2026-12-31 04:13:09,Bhopal,Madhya Pradesh,23.2599,77.4126,162,162,86,,11.7,7.3,26.3,13.18,88,2.06,Mist,mist
+2026-12-31 04:13:09,Kanpur,Uttar Pradesh,26.4499,80.3319,139,139,61,,20.6,4.3,0.8,9.09,42,3.22,Clouds,scattered clouds
+2026-12-31 04:13:09,Guwahati,Assam,26.1445,91.7362,191,191,128,,0.6,30.6,4.6,16,100,1.54,Mist,mist
+2026-12-31 04:13:09,Amaravati,Andhra Pradesh,16.513,80.5165,25,25,25,,7.6,3.2,8.3,21.95,96,0.95,Clear,clear sky
+2026-12-31 04:13:09,Itanagar,Arunachal Pradesh,27.0844,93.6053,110,110,69,,12.8,3.7,3.1,14.7,81,1.53,Clear,clear sky
+2026-12-31 04:13:09,Dispur,Assam,26.1433,91.7898,177,177,121,,,8.8,5.5,15.97,87,0.86,Clear,clear sky
+2026-12-31 04:13:09,Raipur,Chhattisgarh,21.2514,81.6296,157,157,81,,7.9,5.6,,16.86,66,1.72,Clear,clear sky
+2026-12-31 04:13:09,Panaji,Goa,15.4909,73.8278,119,119,65,,4,4.6,7.2,25.22,68,2.42,Clear,clear sky
+2026-12-31 04:13:09,Gandhinagar,Gujarat,23.2156,72.6369,152,152,82,,4.8,2.5,6.8,15.85,33,6.17,Smoke,smoke
+2026-12-31 04:13:09,Shimla,Himachal Pradesh,31.1048,77.1734,168,168,101,,9.4,10.3,2.9,4.91,36,2.9,Clouds,overcast clouds
+2026-12-31 04:13:09,Ranchi,Jharkhand,23.3441,85.3096,157,157,83,,3,8.5,6.8,13.99,88,2.57,Fog,fog
+2026-12-31 04:13:09,Thiruvananthapuram,Kerala,8.5241,76.9366,50,50,38,,1.7,5,8.9,27.85,89,1.03,Mist,mist
+2026-12-31 04:13:09,Imphal,Manipur,24.817,93.9368,79,79,34,,,29,0.4,8.91,86,1.06,Clear,clear sky
+2026-12-31 04:13:09,Shillong,Meghalaya,25.5788,91.8933,177,177,121,,,8.8,5.5,7.38,62,0.88,Clear,clear sky
+2026-12-31 04:13:09,Aizawl,Mizoram,23.7271,92.7176,37,,37,,0.5,3.6,8.7,8.57,93,1.02,Clear,clear sky
+2026-12-31 04:13:09,Kohima,Nagaland,25.6751,94.1086,79,79,34,,,29,0.4,9.2,88,1.53,Clear,clear sky
+2026-12-31 04:13:09,Bhubaneswar,Odisha,20.2961,85.8245,166,166,122,,9.3,7.6,18.2,19.98,94,1.54,Fog,fog
+2026-12-31 04:13:09,Gangtok,Sikkim,27.3389,88.6065,93,93,40,,3,0.5,0.5,9.37,54,2.46,Clear,clear sky
+2026-12-31 04:13:09,Agartala,Tripura,23.8315,91.2868,137,137,96,,5.1,10.1,1,15.93,64,1.66,Clear,clear sky
+2026-12-31 04:13:09,Dehradun,Uttarakhand,30.3165,78.0322,164,164,75,,18.3,1.2,7.9,11.68,45,1.24,Clouds,overcast clouds
+2026-12-31 04:13:09,Port Blair,Andaman and Nicobar Islands,11.6234,92.7265,120,120,53,,,,,26.05,78,2.5,Clouds,overcast clouds
+2026-12-31 04:13:09,Daman,Dadra and Nagar Haveli and Daman and Diu,20.3974,72.8328,88,88,69,,9.8,6.6,3.5,22.78,62,2.33,Clouds,scattered clouds
+2026-12-31 04:13:09,Srinagar,Jammu and Kashmir,34.0837,74.7973,23,23,13,,7,1.5,,-2.19,89,0.36,Clouds,overcast clouds
+2026-12-31 04:13:09,Leh,Ladakh,34.1526,77.5771,23,23,13,,7,1.5,,-19.21,81,1.45,Clouds,overcast clouds
+2026-12-31 04:13:09,Kavaratti,Lakshadweep,10.5669,72.642,115,115,56,,6.4,0.8,10.8,28.21,79,5.19,Clouds,few clouds
+2026-12-31 04:13:09,Puducherry,Puducherry,11.9416,79.8083,28,28,21,,7.3,3.7,9,23.51,92,3.36,Clouds,broken clouds
